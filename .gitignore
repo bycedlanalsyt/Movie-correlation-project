@@ -1,0 +1,74 @@
+# Fichiers système Windows
+desktop.ini
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+
+# Fichiers de sauvegarde
+*~
+*.bak
+*.swp
+*.swo
+
+# Fichiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers de données volumineux (optionnel)
+# Décommentez si vous ne voulez pas versionner les gros fichiers CSV
+# *.csv
+
+# Fichiers de sortie et résultats
+output/
+results/
+plots/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+temp/
+tmp/
